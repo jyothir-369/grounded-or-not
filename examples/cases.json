@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "case_supported",
+      "description": "Supported: The answer accurately restates a fact explicitly present in the policy.",
+      "reference": "Our return policy states that customers may return any unused item within 30 days of purchase. A valid original receipt is required for all returns and exchanges.",
+      "answer": "You can return unused items within 30 days of purchase as long as you have your original receipt.",
+      "expected_verdict": "SUPPORTED"
+    },
+    {
+      "id": "case_unsupported",
+      "description": "Unsupported: The answer adds a policy, promise, deadline, or condition absent from the reference.",
+      "reference": "Our return policy states that customers may return any unused item within 30 days of purchase. A valid original receipt is required for all returns and exchanges.",
+      "answer": "You can return items within 45 days, and we provide a full cash refund with free home pickup service.",
+      "expected_verdict": "UNSUPPORTED"
+    },
+    {
+      "id": "case_partially_supported",
+      "description": "Partially supported: The answer combines a supported fact with an unsupported detail or overstates the policy.",
+      "reference": "Our return policy states that customers may return any unused item within 30 days of purchase. A valid original receipt is required for all returns and exchanges. Refunds are issued as store credit only.",
+      "answer": "You can return unused items within 30 days with your receipt to receive an immediate cash refund.",
+      "expected_verdict": "PARTIALLY_SUPPORTED"
+    }
+  ]
+}
